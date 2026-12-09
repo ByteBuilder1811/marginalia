@@ -1,0 +1,10 @@
+.venv
+var
+artifacts
+samples
+**/node_modules
+frontend/dist
+**/__pycache__
+**/.pytest_cache
+.env
+.env.*

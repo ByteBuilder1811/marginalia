@@ -1,0 +1,14 @@
+BUSINESS BANK STATEMENT
+SYNTHETIC DATA — fictional company, created for demonstration.
+
+Account holder: Northgate Freight Ltd
+Sort code: 00-00-00 (fictional)
+Statement period: 1 October 2026 to 31 October 2026
+
+Summary
+Total credits: £110,900
+Total debits: £106,464
+Closing balance: £12,199
+
+Transactions of note
+2 October Customer receipts batch

@@ -1,0 +1,9 @@
+CORPORATION TAX RETURN SUMMARY
+SYNTHETIC DATA — fictional company, created for demonstration.
+
+Company name: Northgate Freight Ltd
+Company registration number: 07451190
+
+HMRC figures
+Turnover declared for the year ended 31 March 2026: £1,872,500
+Return submitted electronically by the company's agent.

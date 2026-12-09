@@ -1,0 +1,11 @@
+COMPANY REGISTRY EXTRACT
+SYNTHETIC DATA — fictional company, created for demonstration.
+
+Register of companies
+Company name: Northgate Freight Ltd
+Company number: 07451190
+Incorporated on: 9 January 2011
+Registered office: Unit 7 Dock Lane, Hull, HU9 1XX
+
+Officers
+Director: Mark Doyle

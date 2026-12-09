@@ -1,0 +1,18 @@
+SME CREDIT APPLICATION
+SYNTHETIC DATA — fictional company, created for demonstration.
+
+Applicant details
+Legal name: Northgate Freight Ltd
+Company number: 07451190
+Registered address: Unit 7 Dock Lane, Hull, HU9 1XX
+Trading since: 2012
+Directors: Mark Doyle
+
+Facility requested
+Amount requested: £350,000
+Application date: 12 November 2026
+
+Financial summary
+Annual turnover: £2,600,000 (year ended 31 March 2026)
+
+The applicant declares that the information given in this application is complete and accurate.

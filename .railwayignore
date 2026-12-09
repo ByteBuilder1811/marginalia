@@ -1,0 +1,14 @@
+# This folder is not a git repository, so .gitignore is not applied to `railway up`; repeat those rules here.
+.venv/
+var/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+# Not needed in the image (the Dockerfile only copies backend/ and frontend/). Keeps the upload small.
+artifacts/
+samples/
+docs/
+scripts/
